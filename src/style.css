@@ -1,0 +1,312 @@
+/* The Coding Playground — student-owned sandbox. See VISION.md for guiding principles. */
+:root {
+    /* Playful, welcoming palette for learners */
+    --primary: #FF6B6B; /* Bright pinkish red */
+    --secondary: #FFD93D; /* Sunny yellow */
+    --tertiary: #6BCB77; /* Mint green */
+    --quaternary: #4D96FF; /* Sky blue */
+    --background: #FFF9F0; /* Soft cream */
+    --text: #2C363F; /* Dark slate */
+    --card-bg: #FFFFFF; /* White */
+    
+    /* Font family */
+    --font-heading: 'Fredoka One', cursive;
+    --font-body: 'Nunito', sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--background);
+    color: var(--text);
+    font-family: var(--font-body);
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* Header styling */
+header {
+    background-color: var(--quaternary);
+    color: white;
+    padding: 3rem 1rem;
+    text-align: center;
+    border-bottom: 8px solid var(--primary);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    border-bottom-left-radius: 50% 10px;
+    border-bottom-right-radius: 50% 10px;
+}
+
+header h1 {
+    font-family: var(--font-heading);
+    font-size: 3rem;
+    margin-bottom: 0.5rem;
+    text-shadow: 2px 2px 0px rgba(0,0,0,0.2);
+}
+
+header p {
+    font-size: 1.2rem;
+    font-weight: 700;
+}
+
+/* Main Content area */
+main {
+    flex: 1;
+    max-width: 1000px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+/* Hero card styling */
+.hero-card {
+    background-color: var(--card-bg);
+    border: 4px solid var(--secondary);
+    border-radius: 20px;
+    padding: 2.5rem;
+    text-align: center;
+    box-shadow: 0 10px 20px rgba(255, 217, 61, 0.2);
+    margin-bottom: 3rem;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-card h2 {
+    font-family: var(--font-heading);
+    color: var(--primary);
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.hero-card p {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+    color: var(--text);
+}
+
+/* Fun button styling */
+.whimsical-btn {
+    background-color: var(--tertiary);
+    color: white;
+    font-family: var(--font-heading);
+    font-size: 1.2rem;
+    padding: 1rem 2rem;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    box-shadow: 0 5px 0px #3d9e47;
+    transition: all 0.2s ease;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.whimsical-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 7px 0px #3d9e47;
+}
+
+.whimsical-btn:active {
+    transform: translateY(3px);
+    box-shadow: 0 2px 0px #3d9e47;
+}
+
+/* Skills section */
+.skills-section h2, .interactive-area h2 {
+    font-family: var(--font-heading);
+    color: var(--text);
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 2rem;
+    position: relative;
+}
+
+.skills-section h2::after, .interactive-area h2::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 5px;
+    background-color: var(--primary);
+    margin: 10px auto 0;
+    border-radius: 10px;
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+    margin-bottom: 4rem;
+}
+
+.skill-card {
+    background-color: var(--card-bg);
+    padding: 2rem;
+    border-radius: 20px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: 3px solid transparent;
+}
+
+.skill-card h3 {
+    font-family: var(--font-heading);
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+}
+
+.skill-card:hover {
+    /* JS mousemove handler controls transform to avoid conflict with the 3D tilt */
+    box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+}
+
+.html-card {
+    border-color: #E44D26;
+    box-shadow: 0 10px 0px rgba(228, 77, 38, 0.2);
+}
+.html-card h3 { color: #E44D26; }
+
+.css-card {
+    border-color: #264DE4;
+    box-shadow: 0 10px 0px rgba(38, 77, 228, 0.2);
+}
+.css-card h3 { color: #264DE4; }
+
+.js-card {
+    border-color: #F0DB4F;
+    box-shadow: 0 10px 0px rgba(240, 219, 79, 0.2);
+}
+.js-card h3 { color: #D4B830; }
+
+/* Path section */
+.path-section {
+    margin-bottom: 4rem;
+}
+
+.path-section h2 {
+    font-family: var(--font-heading);
+    color: var(--text);
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 2rem;
+    position: relative;
+}
+
+.path-section h2::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 5px;
+    background-color: var(--primary);
+    margin: 10px auto 0;
+    border-radius: 10px;
+}
+
+.path-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.path-list li {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    background-color: var(--card-bg);
+    border-radius: 14px;
+    padding: 1rem 1.5rem;
+    font-size: 1.05rem;
+    font-weight: 700;
+    box-shadow: 0 4px 0px rgba(0,0,0,0.06);
+    border: 2px solid transparent;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.path-list li:hover {
+    border-color: var(--quaternary);
+    box-shadow: 0 6px 0px rgba(77, 150, 255, 0.2);
+}
+
+.path-step {
+    background-color: var(--quaternary);
+    color: white;
+    font-family: var(--font-heading);
+    font-size: 1rem;
+    width: 2rem;
+    height: 2rem;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+/* Sandbox play area */
+.interactive-area {
+    background-color: white;
+    padding: 2rem;
+    border-radius: 20px;
+    border: 3px dashed var(--quaternary);
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+#canvas-area {
+    width: 100%;
+    height: 300px;
+    background-color: #F0F8FF;
+    border-radius: 15px;
+    margin: 1rem 0;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#rat-the-cat {
+    height: 200px;
+    max-width: 90%;
+    object-fit: contain;
+    z-index: 1;
+    transform-origin: center center;
+    cursor: pointer;
+}
+
+/* Footer styling */
+footer {
+    background-color: var(--text);
+    color: white;
+    text-align: center;
+    padding: 2rem;
+    font-weight: 700;
+    margin-top: auto;
+    border-top: 5px solid var(--secondary);
+}
+
+/* Fun Animations */
+@keyframes pop {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.2); }
+    100% { transform: scale(1); }
+}
+
+.pop-anim {
+    animation: pop 0.4s ease-in-out;
+}
+
+@keyframes cool-cat-effect {
+    0% { transform: scale(1) translateY(0) rotate(0); filter: hue-rotate(0deg); }
+    25% { transform: scale(1.2) translateY(-30px) rotate(-10deg); filter: hue-rotate(90deg); }
+    50% { transform: scale(1.4) translateY(-50px) rotate(10deg); filter: hue-rotate(180deg); }
+    75% { transform: scale(1.2) translateY(-30px) rotate(-10deg); filter: hue-rotate(270deg); }
+    100% { transform: scale(1) translateY(0) rotate(0); filter: hue-rotate(360deg); }
+}
+
+.cat-magic-active {
+    animation: cool-cat-effect 1.5s ease-in-out;
+}
